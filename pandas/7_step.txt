@@ -1,0 +1,27 @@
+1--select specific column
+2--filter rows
+3--columns multiple condition
+
+
+1-square brackets(if select any column)
+2-boolean condition(for filter)
+
+selecting columns
+1-a series
+2-- dataframe multiple column of data
+
+syntax--  column = df("column name")
+subset = df("column1", "column2"....)
+
+
+filtering rows-- I should those people who the age is greater then 24(data exteract).
+
+boolean indexing
+
+#based on a single condition
+
+filtered_rows = df[df("column_name")]>50000  for single condition
+
+#for multiple condition
+filtered_Rows = df[(df["Salary"]>salary) & (df["column2"]<80000)] 
+

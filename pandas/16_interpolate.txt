@@ -1,0 +1,21 @@
+interpolate -- it is a techenique with the help of fill the estimated value
+
+10
+20
+NaN -- 30 can be come
+40
+50
+
+
+linear interpolution(why we use)
+1-- preserved data integrety
+2-- smooth trends
+3-- avoid data loss
+
+
+interpolate method() --this is find the the values of estimates and fill the data
+
+types of interpolution - 
+linear
+polynomial
+time

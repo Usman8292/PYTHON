@@ -1,0 +1,7 @@
+why do we need explore the data
+
+1-understand  the data sets(like rows, column, text)
+2-idenify the problem(find the missing data)
+3-plan next steps
+
+

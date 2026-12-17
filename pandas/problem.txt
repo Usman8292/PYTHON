@@ -1,0 +1,12 @@
+0-what type of data
+1- rows, columns
+2-missing data
+
+
+info() method  -- to summerise our data sets
+to find-------
+1- numbers of rows and columns
+2- column name
+3- data type
+4- non null counts
+5-memory  usage of the data frame
